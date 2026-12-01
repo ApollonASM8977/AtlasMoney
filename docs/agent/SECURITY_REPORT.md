@@ -4,7 +4,7 @@ Généré le 2026-12-01 par `security-kit/security_report.py` depuis GitHub (`Ap
 
 | Contrôle | État |
 |---|---|
-| Scan commun (gitleaks, OSV-Scanner, Semgrep) | 0 secret(s), 0 dépendance(s) vulnérable(s), 8 constat(s) de code (success, `stg` `b37ab38`, le 2026-12-01) : https://github.com/ApollonASM8977/AtlasMoney/actions/runs/46727689729 |
+| Scan commun (gitleaks, OSV-Scanner, Semgrep) | 0 secret(s), 0 dépendance(s) vulnérable(s), 8 constat(s) de code (success, `stg` `5856f46`, le 2026-12-01) : https://github.com/ApollonASM8977/AtlasMoney/actions/runs/46729310894 |
 | Alertes Dependabot | 0 ouverte(s) |
 | Alertes CodeQL (code scanning) | 1 ouverte(s) : high 1 |
 | Alertes secret scanning de GitHub | 0 ouverte(s) |
