@@ -1,0 +1,13 @@
+# Monthly update pull requests to stg (never to the branch that deploys). Takes effect once on the default branch.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: stg
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7 # a release younger than a week is not proposed
+    groups:
+      actions:
+        patterns: ["*"]
