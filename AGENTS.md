@@ -13,3 +13,4 @@
 - **Folder**: mini-PC `D:\My Project\Personnel\AtlasMoney`; on another computer, `~/agents-rules/sync-all.cmd` clones it in the same place under that computer's root.
 - **Where we are**: `README.md`; create `docs/agent/HANDOFF.md` (and the other traces of the master file) as soon as real work starts here.
 - **Rules learned on this project**: none yet.
+- **Council** (master section 3D): default experts Sécurité Red Team, Sécurité Blue Team, Finance / business, Juridique / conformité (payments).
