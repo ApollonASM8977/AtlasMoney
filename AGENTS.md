@@ -4,7 +4,7 @@
 
 ## This project
 
-- **What it is**: Atlas Money, a mobile money web application (accounts, transfers, withdrawals, administration fees), first version. Almost the same code as `bank.atlas.bk`: ask the owner which one is current before working.
+- **What it is**: Atlas Money, a mobile money web application (accounts, transfers, withdrawals, administration fees), first version. **Archived on 2026-12-01 (owner's decision): read-only on GitHub; the current version is `bank.atlas.bk`.** Its security fixes were made there only; this first version keeps its known flaws (SQL injection, plain-text passwords, hard-coded admin account) and must never be deployed.
 - **Category**: Personnel; public repository: nothing private may be written in it (no secret, no private matter).
 - **Stack**: PHP 8, MySQL, HTML/CSS/JS.
 - **Install, run, test**:
